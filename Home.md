@@ -272,7 +272,7 @@ Kontribusi sangat terbuka—Anda bisa:([[GitHub](https://github.com/heruhendri/C
 
 Anda bisa menghubungi pemilik repositori melalui:([[GitHub](https://github.com/heruhendri/CONFIG-VPN)][1])
 
-* **Telegram**: [[@heruhendri](https://t.me/heruhendri)](https://t.me/heruhendri)
+* **Telegram**: [[@heruhendri](https://t.me/heruhendri)](https://t.me/GbtTapiPngnSndiri)
 * **Email**: [[heruu2004@gmail.com](mailto:heruu2004@gmail.com)](mailto:heruu2004@gmail.com)
 * **GitHub**: [[heruhendri](https://github.com/heruhendri)](https://github.com/heruhendri)
 
